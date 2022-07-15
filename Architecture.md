@@ -2,7 +2,7 @@
 
 The architecture leveraged is shown in the diagram below
 
-![architecture drawio](https://user-images.githubusercontent.com/97596644/178784753-2e01d82c-5f08-4fa9-bfbc-dd94431b0345.png)
+![architecture drawio (1)](https://user-images.githubusercontent.com/97596644/179193799-b3b007f0-3905-441b-a2be-d64a018c67b0.png)
 
 ### Cognito
 
